@@ -141,5 +141,11 @@ jobs:
             git add images/daily-archive
           fi
           git diff --cached --quiet || git commit -m "Auto-update Pineview camera $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git pull --rebase origin main
+          # The photo + timelapse were already published to the camera-media
+          # branch above. The copies tracked on main are only a fallback and
+          # are no longer committed here, so put them back as committed --
+          # otherwise their working-tree changes make "git pull --rebase"
+          # refuse ("You have unstaged changes").
+          git checkout -- images/pineview-cam-latest.jpg images/pineview-cam-timelapse.mp4 2>/dev/null || true
+          git pull --rebase --autostash origin main
           git push
