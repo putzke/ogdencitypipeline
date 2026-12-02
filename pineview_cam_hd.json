@@ -1,0 +1,34 @@
+{
+  "photos": [
+    {
+      "id": "6aee41bed03c43bca3011c1d",
+      "date": "2026-11-06T21:08:14.353Z",
+      "tag": "day",
+      "file": "images/hd/6aee41bed03c43bca3011c1d.jpg"
+    },
+    {
+      "id": "6ae8c36a0f98a28fe0a35339",
+      "date": "2026-11-02T17:07:54.605Z",
+      "tag": "day",
+      "file": "images/hd/6ae8c36a0f98a28fe0a35339.jpg"
+    },
+    {
+      "id": "6ae8c112038029784c82cc0b",
+      "date": "2026-11-02T16:57:54.414Z",
+      "tag": "day",
+      "file": "images/hd/6ae8c112038029784c82cc0b.jpg"
+    },
+    {
+      "id": "6ae8bebadcacadd7adec3e3b",
+      "date": "2026-11-02T16:47:54.753Z",
+      "tag": "day",
+      "file": "images/hd/6ae8bebadcacadd7adec3e3b.jpg"
+    },
+    {
+      "id": "6ab7ec147792063e15e23c83",
+      "date": "2026-09-26T16:00:20.713Z",
+      "tag": "day",
+      "file": "images/hd/6ab7ec147792063e15e23c83.jpg"
+    }
+  ]
+}

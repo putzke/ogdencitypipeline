@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-02T11:40:45Z",
+  "source": "USBR Water Operations 40-Day Dataset",
+  "source_url": "https://www.usbr.gov/rsvrWater/rsv40Day.html?siteid=946&reservoirtype=Reservoir",
+  "source_short": "USBR",
+  "fallback_used": false,
+  "target_elevation": 4835.0,
+  "current": {
+    "date": "30-Nov-2026",
+    "elevation_ft": 4832.2,
+    "storage_af": 2165,
+    "inflow_cfs": 63,
+    "release_cfs": 63
+  },
+  "trends": {
+    "daily_change_ft": 0.0,
+    "avg_7day_drop_ft": -0.04,
+    "remaining_to_target_ft": -2.8,
+    "est_days_to_target": null,
+    "drawdown_progress_pct": 100
+  },
+  "recent_history": [
+    {
+      "date": "30-Nov-2026",
+      "elevation": 4832.2,
+      "storage_af": 2165,
+      "inflow_cfs": 63,
+      "release_cfs": 63
+    },
+    {
+      "date": "29-Nov-2026",
+      "elevation": 4832.2,
+      "storage_af": 2165,
+      "inflow_cfs": 23,
+      "release_cfs": 63
+    },
+    {
+      "date": "28-Nov-2026",
+      "elevation": 4832.4,
+      "storage_af": 2244,
+      "inflow_cfs": 70,
+      "release_cfs": 50
+    },
+    {
+      "date": "27-Nov-2026",
+      "elevation": 4832.3,
+      "storage_af": 2205,
+      "inflow_cfs": 67,
+      "release_cfs": 27
+    },
+    {
+      "date": "26-Nov-2026",
+      "elevation": 4832.1,
+      "storage_af": 2126,
+      "inflow_cfs": 27,
+      "release_cfs": 27
+    },
+    {
+      "date": "25-Nov-2026",
+      "elevation": 4832.1,
+      "storage_af": 2126,
+      "inflow_cfs": 85,
+      "release_cfs": 27
+    },
+    {
+      "date": "24-Nov-2026",
+      "elevation": 4831.8,
+      "storage_af": 2011,
+      "inflow_cfs": 28,
+      "release_cfs": 47
+    }
+  ]
+}
