@@ -1759,7 +1759,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
         <a href="#gallery" style="font-family:'Open Sans',sans-serif;font-size:0.8rem;font-weight:600;color:#fff;text-decoration:underline;text-underline-offset:2px;" data-i18n="wk_photos_all">View all project photos &amp; videos &rarr;</a>
       </div>
       <div id="volunteer" style="width:100%;display:flex;justify-content:center;margin-top:12px;">
-        <style>.vol-media{flex:0 0 260px;width:260px;align-self:stretch;min-height:150px;border-radius:6px;overflow:hidden;border:1px solid rgba(226,185,135,0.55)}.vol-media img.vol-photo{width:100%;height:100%;object-fit:cover;display:block}@media(max-width:900px){.vol-media{display:none}}</style>
+        <style>.vol-media{flex:0 0 auto;display:flex;gap:8px;align-self:center}.vol-thumb{width:128px;height:128px;padding:0;margin:0;background:none;border:1px solid rgba(226,185,135,0.55);border-radius:6px;overflow:hidden;cursor:zoom-in;display:block;transition:transform .15s,border-color .15s}.vol-thumb:hover,.vol-thumb:focus-visible{transform:scale(1.04);border-color:#E2B987;outline:none}.vol-thumb img{width:100%;height:100%;object-fit:cover;display:block}@media(max-width:900px){.vol-media{display:none}}
+#volLb{position:fixed;inset:0;z-index:10000;background:rgba(10,24,36,0.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}#volLb.open{display:flex}#volLb img{max-width:min(92vw,1100px);max-height:80vh;border-radius:6px;box-shadow:0 8px 40px rgba(0,0,0,.6)}#volLb .vlb-cap{color:#fff;font-family:'Open Sans',sans-serif;font-size:.85rem;margin-top:10px;text-align:center}#volLb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:50%;width:42px;height:42px;font-size:1.4rem;line-height:1;cursor:pointer}#volLb button:hover,#volLb button:focus-visible{background:rgba(255,255,255,.3);outline:none}#volLb .vlb-x{top:14px;right:14px}#volLb .vlb-p{left:14px;top:50%;transform:translateY(-50%)}#volLb .vlb-n{right:14px;top:50%;transform:translateY(-50%)}</style>
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px;max-width:940px;background:rgba(255,255,255,0.07);border:1px solid rgba(226,185,135,0.55);border-left:5px solid var(--canyon-rust);border-radius:8px;padding:14px 18px;text-align:left;">
           <div style="flex:1 1 320px;min-width:240px;">
             <div style="font-family:'Barlow Condensed',sans-serif;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--canyon-stone);" data-i18n="vol_label">🐟 Volunteers needed</div>
@@ -1767,7 +1768,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
             <div style="font-family:'Open Sans',sans-serif;font-size:0.8rem;color:rgba(255,255,255,0.88);line-height:1.55;margin-top:6px;" data-i18n="vol_body">Utah DWR needs volunteers to assemble about 1,300 artificial fish habitat structures, haul them to Pineview, and place them on the exposed reservoir bed. Assembly is 5–9 p.m. at a warehouse in Business Depot Ogden on Dec. 14, 15, and 16. Daytime transport from Ogden to Eden is Dec. 10, 11, 16, 17, and 18 (bring your own trailer and tie-down straps). Installation is Jan. 5–8, 2027; leave your contact info on the form to be notified when sign-ups open.</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLSegiLu_0bjRDSHAW3XsMjF_I0CJxjuECIrikrliYyfSctTO4g/viewform" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;background:var(--canyon-rust);color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:0.9rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:7px 18px;border-radius:20px;border:1px solid rgba(226,185,135,0.6);" data-i18n="vol_btn">Sign up to volunteer →</a>
           </div>
-          <div class="vol-media"><img class="vol-photo" src="images/pineview-habitat-assembly.jpg" alt="Volunteers assembling fish habitat structures in a warehouse" loading="lazy" width="631" height="495"></div>
+          <div class="vol-media">
+            <button type="button" class="vol-thumb" onclick="volLbOpen(0)" aria-label="Enlarge photo: volunteers assembling fish habitat structures"><img src="images/pineview-habitat-assembly.jpg" alt="Volunteers assembling fish habitat structures in a warehouse" loading="lazy" width="128" height="128"></button>
+            <button type="button" class="vol-thumb" onclick="volLbOpen(1)" aria-label="Enlarge photo: crew deploying a fish habitat structure from a boat"><img src="images/habitat-structure-boat.jpg" alt="Two crew members on an aluminum work boat handling a green fish habitat structure" loading="lazy" width="128" height="128"></button>
+          </div>
         </div>
       </div>
     </div>
@@ -4291,6 +4295,33 @@ document.addEventListener('DOMContentLoaded', function() {
     .catch(function(e) {
       document.getElementById('elevVal').textContent = 'Data unavailable';
     });
+})();
+</script>
+<!-- Volunteer panel photo viewer -->
+<div id="volLb" role="dialog" aria-modal="true" aria-label="Photo viewer" onclick="if(event.target===this)volLbClose()">
+  <button type="button" class="vlb-x" onclick="volLbClose()" aria-label="Close photo">&times;</button>
+  <button type="button" class="vlb-p" onclick="volLbStep(-1)" aria-label="Previous photo">&#8249;</button>
+  <img id="volLbImg" alt="">
+  <button type="button" class="vlb-n" onclick="volLbStep(1)" aria-label="Next photo">&#8250;</button>
+  <div class="vlb-cap" id="volLbCap"></div>
+</div>
+<script>
+(function(){
+  var photos=[
+    {src:"images/pineview-habitat-assembly.jpg",alt:"Volunteers assembling fish habitat structures in a warehouse",cap:"Volunteers assembling fish habitat structures"},
+    {src:"images/habitat-structure-boat.jpg",alt:"Two crew members on an aluminum work boat handling a green fish habitat structure",cap:"A fish habitat structure being handled from a work boat"}
+  ], i=0, lastFocus=null;
+  var box=document.getElementById("volLb"), img=document.getElementById("volLbImg"), cap=document.getElementById("volLbCap");
+  function show(){ img.src=photos[i].src; img.alt=photos[i].alt; cap.textContent=photos[i].cap+" ("+(i+1)+" of "+photos.length+")"; }
+  window.volLbOpen=function(n){ i=n; lastFocus=document.activeElement; show(); box.classList.add("open"); box.querySelector(".vlb-x").focus(); };
+  window.volLbClose=function(){ box.classList.remove("open"); if(lastFocus&&lastFocus.focus) lastFocus.focus(); };
+  window.volLbStep=function(d){ i=(i+d+photos.length)%photos.length; show(); };
+  document.addEventListener("keydown",function(e){
+    if(!box.classList.contains("open")) return;
+    if(e.key==="Escape") volLbClose();
+    else if(e.key==="ArrowLeft") volLbStep(-1);
+    else if(e.key==="ArrowRight") volLbStep(1);
+  });
 })();
 </script>
 </body>
