@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T22:45:58Z",
-  "photo_date": "2026-12-14T22:42:26.689Z",
+  "updated": "2026-12-14T23:00:52Z",
+  "photo_date": "2026-12-14T22:57:28.230Z",
   "photo_tag": "day",
   "source": "SPYPOINT Flex-S-Dark (unofficial API)",
   "hold": false,
@@ -8,7 +8,7 @@
   "timelapse_loop_seconds": 12,
   "timelapse_frame_count": 121,
   "timelapse_available": true,
-  "timelapse_updated": "2026-12-14T22:45:58Z",
+  "timelapse_updated": "2026-12-14T23:00:52Z",
   "camera_status": {
     "temperature_f": 32,
     "power": {
@@ -29,6 +29,6 @@
       "pct": 100,
       "level": "high"
     },
-    "status_updated": "2026-12-14T15:42:42.000Z"
+    "status_updated": "2026-12-14T15:57:43.000Z"
   }
 }
