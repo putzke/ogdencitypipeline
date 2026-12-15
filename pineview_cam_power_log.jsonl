@@ -1,4 +1,3 @@
-{"t": "2026-11-25T02:45:33Z", "status_updated": "2026-11-24T19:42:43.000Z", "temp_f": 28, "battery_pct": 57, "battery_level": "medium", "solar_pct": 35, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
 {"t": "2026-11-25T03:00:45Z", "status_updated": "2026-11-24T19:57:43.000Z", "temp_f": 28, "battery_pct": 57, "battery_level": "medium", "solar_pct": 35, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
 {"t": "2026-11-25T03:15:42Z", "status_updated": "2026-11-24T20:12:43.000Z", "temp_f": 28, "battery_pct": 57, "battery_level": "medium", "solar_pct": 35, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
 {"t": "2026-11-25T03:30:37Z", "status_updated": "2026-11-24T20:27:44.000Z", "temp_f": 28, "battery_pct": 57, "battery_level": "medium", "solar_pct": 35, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
@@ -1998,3 +1997,4 @@
 {"t": "2026-12-15T19:15:35Z", "status_updated": "2026-12-15T12:12:39.000Z", "temp_f": 47, "battery_pct": 55, "battery_level": "medium", "solar_pct": 29, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
 {"t": "2026-12-15T19:30:39Z", "status_updated": "2026-12-15T12:27:40.000Z", "temp_f": 49, "battery_pct": 55, "battery_level": "medium", "solar_pct": 29, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
 {"t": "2026-12-15T19:45:35Z", "status_updated": "2026-12-15T12:42:39.000Z", "temp_f": 49, "battery_pct": 55, "battery_level": "medium", "solar_pct": 29, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
+{"t": "2026-12-15T20:02:21Z", "status_updated": "2026-12-15T12:57:59.000Z", "temp_f": 48, "battery_pct": 55, "battery_level": "medium", "solar_pct": 30, "solar_level": "medium", "external_pct": 100, "external_level": "high", "signal_pct": 100}
