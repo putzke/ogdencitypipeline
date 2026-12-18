@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:00:20Z",
+  "updated": "2026-12-18T05:15:03Z",
   "location": "Huntsville, UT 84317",
   "latitude": 41.26077,
   "longitude": -111.76994,
@@ -13,7 +13,7 @@
   "forecast": [
     {
       "date": "2026-12-17",
-      "hi_f": 32,
+      "hi_f": 33,
       "lo_f": 14,
       "precip_in": 0.0,
       "precip_prob_pct": 0,
@@ -23,8 +23,8 @@
     },
     {
       "date": "2026-12-18",
-      "hi_f": 34,
-      "lo_f": 19,
+      "hi_f": 32,
+      "lo_f": 20,
       "precip_in": 0.0,
       "precip_prob_pct": 3,
       "weathercode": 3,
@@ -33,17 +33,17 @@
     },
     {
       "date": "2026-12-19",
-      "hi_f": 39,
-      "lo_f": 31,
+      "hi_f": 42,
+      "lo_f": 32,
       "precip_in": 0.0,
-      "precip_prob_pct": 2,
+      "precip_prob_pct": 4,
       "weathercode": 3,
       "label": "Overcast",
       "icon": "\u2601\ufe0f"
     },
     {
       "date": "2026-12-20",
-      "hi_f": 42,
+      "hi_f": 43,
       "lo_f": 33,
       "precip_in": 0.0,
       "precip_prob_pct": 0,
@@ -53,28 +53,28 @@
     },
     {
       "date": "2026-12-21",
-      "hi_f": 41,
-      "lo_f": 12,
-      "precip_in": 0.36,
-      "precip_prob_pct": 79,
-      "weathercode": 85,
+      "hi_f": 39,
+      "lo_f": 10,
+      "precip_in": 0.39,
+      "precip_prob_pct": 82,
+      "weathercode": 86,
       "label": "Snow showers",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-22",
-      "hi_f": 20,
-      "lo_f": 6,
-      "precip_in": 0.0,
-      "precip_prob_pct": 39,
-      "weathercode": 3,
-      "label": "Overcast",
-      "icon": "\u2601\ufe0f"
+      "hi_f": 21,
+      "lo_f": 5,
+      "precip_in": 0.25,
+      "precip_prob_pct": 41,
+      "weathercode": 86,
+      "label": "Snow showers",
+      "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-23",
-      "hi_f": 17,
-      "lo_f": 2,
+      "hi_f": 16,
+      "lo_f": -2,
       "precip_in": 0.0,
       "precip_prob_pct": 10,
       "weathercode": 3,
