@@ -1,40 +1,30 @@
 {
-  "updated": "2026-12-19T00:27:24Z",
+  "updated": "2026-12-19T09:07:25Z",
   "location": "Huntsville, UT 84317",
   "latitude": 41.26077,
   "longitude": -111.76994,
   "source": "Open-Meteo forecast model (estimate, not a rain gauge reading)",
   "source_url": "https://open-meteo.com/",
   "rainfall_estimate": {
-    "as_of_date": "2026-12-18",
+    "as_of_date": "2026-12-19",
     "last_24h_in": 0.0,
     "last_7d_in": 0.04
   },
   "forecast": [
     {
-      "date": "2026-12-18",
-      "hi_f": 35,
-      "lo_f": 18,
-      "precip_in": 0.0,
-      "precip_prob_pct": 2,
-      "weathercode": 1,
-      "label": "Mostly clear",
-      "icon": "\ud83c\udf24\ufe0f"
-    },
-    {
       "date": "2026-12-19",
       "hi_f": 42,
-      "lo_f": 31,
+      "lo_f": 33,
       "precip_in": 0.0,
-      "precip_prob_pct": 4,
+      "precip_prob_pct": 2,
       "weathercode": 3,
       "label": "Overcast",
       "icon": "\u2601\ufe0f"
     },
     {
       "date": "2026-12-20",
-      "hi_f": 42,
-      "lo_f": 34,
+      "hi_f": 45,
+      "lo_f": 35,
       "precip_in": 0.0,
       "precip_prob_pct": 3,
       "weathercode": 3,
@@ -43,43 +33,53 @@
     },
     {
       "date": "2026-12-21",
-      "hi_f": 42,
-      "lo_f": 17,
-      "precip_in": 0.38,
+      "hi_f": 43,
+      "lo_f": 20,
+      "precip_in": 0.09,
       "precip_prob_pct": 96,
-      "weathercode": 86,
+      "weathercode": 85,
       "label": "Snow showers",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-22",
-      "hi_f": 23,
-      "lo_f": 4,
-      "precip_in": 0.25,
-      "precip_prob_pct": 48,
+      "hi_f": 24,
+      "lo_f": 6,
+      "precip_in": 0.3,
+      "precip_prob_pct": 45,
       "weathercode": 86,
       "label": "Snow showers",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-23",
-      "hi_f": 17,
-      "lo_f": -1,
-      "precip_in": 0.01,
-      "precip_prob_pct": 8,
-      "weathercode": 71,
-      "label": "Light snow",
-      "icon": "\ud83c\udf28\ufe0f"
-    },
-    {
-      "date": "2026-12-24",
-      "hi_f": 22,
+      "hi_f": 19,
       "lo_f": 2,
       "precip_in": 0.0,
-      "precip_prob_pct": 13,
+      "precip_prob_pct": 6,
       "weathercode": 3,
       "label": "Overcast",
       "icon": "\u2601\ufe0f"
+    },
+    {
+      "date": "2026-12-24",
+      "hi_f": 23,
+      "lo_f": 6,
+      "precip_in": 0.0,
+      "precip_prob_pct": 7,
+      "weathercode": 3,
+      "label": "Overcast",
+      "icon": "\u2601\ufe0f"
+    },
+    {
+      "date": "2026-12-25",
+      "hi_f": 30,
+      "lo_f": 15,
+      "precip_in": 0.09,
+      "precip_prob_pct": 23,
+      "weathercode": 71,
+      "label": "Light snow",
+      "icon": "\ud83c\udf28\ufe0f"
     }
   ]
 }
