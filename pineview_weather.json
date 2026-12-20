@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:17:39Z",
+  "updated": "2026-12-20T21:31:55Z",
   "location": "Huntsville, UT 84317",
   "latitude": 41.26077,
   "longitude": -111.76994,
@@ -14,7 +14,7 @@
     {
       "date": "2026-12-20",
       "hi_f": 46,
-      "lo_f": 38,
+      "lo_f": 39,
       "precip_in": 0.0,
       "precip_prob_pct": 2,
       "weathercode": 3,
@@ -23,10 +23,10 @@
     },
     {
       "date": "2026-12-21",
-      "hi_f": 39,
+      "hi_f": 41,
       "lo_f": 17,
-      "precip_in": 0.3,
-      "precip_prob_pct": 85,
+      "precip_in": 0.29,
+      "precip_prob_pct": 90,
       "weathercode": 75,
       "label": "Heavy snow",
       "icon": "\ud83c\udf28\ufe0f"
@@ -35,38 +35,38 @@
       "date": "2026-12-22",
       "hi_f": 24,
       "lo_f": 6,
-      "precip_in": 0.11,
-      "precip_prob_pct": 52,
+      "precip_in": 0.07,
+      "precip_prob_pct": 49,
       "weathercode": 85,
       "label": "Snow showers",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-23",
-      "hi_f": 21,
-      "lo_f": 6,
-      "precip_in": 0.0,
+      "hi_f": 20,
+      "lo_f": 4,
+      "precip_in": 0.04,
       "precip_prob_pct": 8,
-      "weathercode": 51,
-      "label": "Light drizzle",
-      "icon": "\ud83c\udf26\ufe0f"
+      "weathercode": 73,
+      "label": "Snow",
+      "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-24",
       "hi_f": 28,
       "lo_f": 7,
-      "precip_in": 0.0,
-      "precip_prob_pct": 17,
-      "weathercode": 71,
-      "label": "Light snow",
+      "precip_in": 0.02,
+      "precip_prob_pct": 7,
+      "weathercode": 73,
+      "label": "Snow",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-25",
-      "hi_f": 31,
-      "lo_f": 25,
-      "precip_in": 0.81,
-      "precip_prob_pct": 50,
+      "hi_f": 32,
+      "lo_f": 16,
+      "precip_in": 0.4,
+      "precip_prob_pct": 49,
       "weathercode": 85,
       "label": "Snow showers",
       "icon": "\ud83c\udf28\ufe0f"
@@ -74,12 +74,12 @@
     {
       "date": "2026-12-26",
       "hi_f": 35,
-      "lo_f": 18,
-      "precip_in": 0.06,
-      "precip_prob_pct": 15,
-      "weathercode": 85,
-      "label": "Snow showers",
-      "icon": "\ud83c\udf28\ufe0f"
+      "lo_f": 16,
+      "precip_in": 0.0,
+      "precip_prob_pct": 12,
+      "weathercode": 3,
+      "label": "Overcast",
+      "icon": "\u2601\ufe0f"
     }
   ]
 }
