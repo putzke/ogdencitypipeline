@@ -1,45 +1,66 @@
 {
-  "updated": "2026-12-20T17:42:12Z",
+  "updated": "2026-12-21T21:37:57Z",
   "source": "USBR Water Operations 40-Day Dataset",
   "source_url": "https://www.usbr.gov/rsvrWater/rsv40Day.html?siteid=946&reservoirtype=Reservoir",
   "source_short": "USBR",
   "fallback_used": false,
   "target_elevation": 4835.0,
   "current": {
-    "date": "17-Dec-2026",
-    "elevation_ft": 4833.6,
-    "storage_af": 2744,
-    "inflow_cfs": 69,
-    "release_cfs": 26
+    "date": "20-Dec-2026",
+    "elevation_ft": 4834.7,
+    "storage_af": 3239,
+    "inflow_cfs": 77,
+    "release_cfs": 7
   },
   "trends": {
-    "daily_change_ft": 0.2,
-    "avg_7day_drop_ft": -0.17,
-    "remaining_to_target_ft": -1.4,
+    "daily_change_ft": 0.3,
+    "avg_7day_drop_ft": -0.27,
+    "remaining_to_target_ft": -0.3,
     "est_days_to_target": null,
     "drawdown_progress_pct": 100
   },
   "recent_history": [
     {
+      "date": "20-Dec-2026",
+      "elevation": 4834.7,
+      "storage_af": 3239,
+      "inflow_cfs": 77,
+      "release_cfs": 7
+    },
+    {
+      "date": "19-Dec-2026",
+      "elevation": 4834.4,
+      "storage_af": 3100,
+      "inflow_cfs": 76,
+      "release_cfs": 7
+    },
+    {
+      "date": "18-Dec-2026",
+      "elevation": 4834.1,
+      "storage_af": 2964,
+      "inflow_cfs": 52,
+      "release_cfs": 7
+    },
+    {
       "date": "17-Dec-2026",
-      "elevation": 4833.6,
-      "storage_af": 2744,
-      "inflow_cfs": 69,
-      "release_cfs": 26
+      "elevation": 4833.9,
+      "storage_af": 2875,
+      "inflow_cfs": 73,
+      "release_cfs": 7
     },
     {
       "date": "16-Dec-2026",
-      "elevation": 4833.4,
-      "storage_af": 2657,
-      "inflow_cfs": 69,
-      "release_cfs": 26
+      "elevation": 4833.6,
+      "storage_af": 2744,
+      "inflow_cfs": 73,
+      "release_cfs": 8
     },
     {
       "date": "15-Dec-2026",
-      "elevation": 4833.2,
-      "storage_af": 2572,
-      "inflow_cfs": 68,
-      "release_cfs": 26
+      "elevation": 4833.3,
+      "storage_af": 2615,
+      "inflow_cfs": 72,
+      "release_cfs": 8
     },
     {
       "date": "14-Dec-2026",
@@ -47,27 +68,6 @@
       "storage_af": 2488,
       "inflow_cfs": 68,
       "release_cfs": 26
-    },
-    {
-      "date": "13-Dec-2026",
-      "elevation": 4832.8,
-      "storage_af": 2406,
-      "inflow_cfs": 66,
-      "release_cfs": 25
-    },
-    {
-      "date": "12-Dec-2026",
-      "elevation": 4832.6,
-      "storage_af": 2324,
-      "inflow_cfs": 56,
-      "release_cfs": 56
-    },
-    {
-      "date": "11-Dec-2026",
-      "elevation": 4832.6,
-      "storage_af": 2324,
-      "inflow_cfs": 76,
-      "release_cfs": 36
     }
   ]
 }
