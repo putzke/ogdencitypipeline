@@ -293,7 +293,7 @@
 
 <main>
   <h1>📷 Construction Site Camera</h1>
-  <p class="subtitle">Pineview Reservoir Pipeline Crossing — live photo feed and a rolling 10-hour timelapse from the job site.</p>
+  <p class="subtitle" id="camSubtitle">Pineview Reservoir Pipeline Crossing — live photo feed and a rolling 10-hour timelapse from the job site.</p>
 
   <div class="card">
     <div class="card-header">
@@ -304,8 +304,8 @@
       </div>
     </div>
     <div class="offline-banner" id="camOffline" role="status" style="display:none;">
-      <div class="ob-title">📷 Camera temporarily offline</div>
-      The construction camera stopped capturing photos on <span id="offSince">Dec 21 at 5:47 AM</span> and is waiting to be serviced on site, so there is no current view and the timelapse is paused. The photo below is the most recent daylight image on file (<span id="offPhoto">Dec 2, 11:12 AM</span>) and is <strong>not</strong> a current view. Photos and the timelapse will return once the camera is back in service.
+      <div class="ob-title" id="obTitle">📷 Camera temporarily offline</div>
+      <span id="obBody">The construction camera stopped capturing photos on <span id="offSince">Dec 21 at 5:47 AM</span> and is waiting to be serviced on site, so there is no current view and the timelapse is paused. The photo below is the most recent daylight image on file (<span id="offPhoto">Dec 2, 11:12 AM</span>) and is <strong>not</strong> a current view. Photos and the timelapse will return once the camera is back in service.</span>
     </div>
     <div class="viewer">
       <img id="camImgLatest" alt="Latest photo from the Pineview crossing construction camera — click for full screen" title="Click for full screen"
@@ -559,9 +559,18 @@
       if (cfg.since_label) $('offSince').textContent = cfg.since_label;
       if (cfg.photo_label) $('offPhoto').textContent = cfg.photo_label;
       $('camBtnTimelapse').disabled = true;
-      $('camBtnTimelapse').textContent = 'Timelapse paused';
-      $('camUpdated').textContent = 'Camera offline since ' + (cfg.since_label || 'Dec 21') + ' · showing archived photo (' + (cfg.photo_label || 'Dec 2') + ')';
-      $('camCadence').textContent = 'Camera not capturing · SPYPOINT Flex-S-Dark';
+      if (cfg.permanent) {
+        $('obTitle').textContent = '📷 Camera permanently discontinued';
+        $('obBody').innerHTML = 'The construction camera has been taken offline <strong>permanently</strong> and will not be returning, so there are no longer any live photos or timelapse videos. It last captured a photo on <span id="offSince">' + (cfg.since_label || 'Dec 21') + '</span>. The photo below is the most recent daylight image on file (<span id="offPhoto">' + (cfg.photo_label || 'Dec 2') + '</span>) and is <strong>not</strong> a current view. Thank you for following the project. For ongoing construction updates, please visit the <a href="../index.html">project website</a>.';
+        $('camSubtitle').textContent = 'Pineview Reservoir Pipeline Crossing — archived photo. The live camera feed and timelapse have ended.';
+        $('camBtnTimelapse').textContent = 'Timelapse ended';
+        $('camUpdated').textContent = 'Camera discontinued · last photo ' + (cfg.since_label || 'Dec 21') + ' · showing archived photo (' + (cfg.photo_label || 'Dec 2') + ')';
+        $('camCadence').textContent = 'Camera discontinued · SPYPOINT Flex-S-Dark';
+      } else {
+        $('camBtnTimelapse').textContent = 'Timelapse paused';
+        $('camUpdated').textContent = 'Camera offline since ' + (cfg.since_label || 'Dec 21') + ' · showing archived photo (' + (cfg.photo_label || 'Dec 2') + ')';
+        $('camCadence').textContent = 'Camera not capturing · SPYPOINT Flex-S-Dark';
+      }
       $('camStatStrip').style.display = 'none';
       $('camToolHint').textContent = 'Archived photo — not a current view. Tip: click the photo to view it full screen.';
       $('camVideo').pause();
@@ -571,6 +580,7 @@
       applyMode();
     } else {
       $('camBtnTimelapse').textContent = '10-Hr Timelapse';
+      $('camSubtitle').textContent = 'Pineview Reservoir Pipeline Crossing — live photo feed and a rolling 10-hour timelapse from the job site.';
       $('camCadence').textContent = 'Camera captures every 5 minutes · SPYPOINT Flex-S-Dark';
     }
   }

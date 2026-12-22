@@ -1,7 +1,8 @@
 {
-  "_help": "CAMERA OFFLINE SWITCH. While \"offline\" is true, the camera page and the home-page camera tile show the archived daylight photo (images/pineview-cam-offline.jpg) with a 'camera offline' notice instead of the live photo and timelapse. When the camera is back in service, change \"offline\" to false and commit this file.",
+  "_help": "CAMERA OFFLINE SWITCH. While \"offline\" is true, the camera page and the home-page camera tile show the archived daylight photo (images/pineview-cam-offline.jpg) instead of the live photo and timelapse. With \"permanent\": true the wording says the camera was discontinued and is not coming back; with false it says 'temporarily offline'. To restart the camera: set \"offline\" to false and commit this file.",
   "offline": true,
   "since": "2026-12-21T12:47:42Z",
   "since_label": "Dec 21 at 5:47 AM",
-  "photo_label": "Dec 2, 11:12 AM"
+  "photo_label": "Dec 2, 11:12 AM",
+  "permanent": true
 }

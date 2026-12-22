@@ -1780,12 +1780,12 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
 <script>
 (function(){
   var img=document.getElementById("camTileImg"); if(!img) return;
-  var TXT={en:{chip:"Offline",badge:"Camera offline",label:"Construction cam (temporarily offline)"},es:{chip:"Sin conexi\u00f3n",badge:"C\u00e1mara fuera de servicio",label:"C\u00e1mara de construcci\u00f3n (temporalmente fuera de servicio)"}};
+  var TXT={en:{chip:"Ended",badge:"Camera discontinued",label:"Construction cam (discontinued)"},es:{chip:"Finalizada",badge:"C\u00e1mara descontinuada",label:"C\u00e1mara de construcci\u00f3n (descontinuada)"}};
   function goOffline(){
     var lang=(document.getElementById("langES")&&document.getElementById("langES").classList.contains("active"))?"es":"en";
     var tile=document.getElementById("camTile"); var chip=tile.querySelector(".cam-live"); var badge=tile.querySelector(".vid-badge"); var label=tile.parentNode.querySelector("[data-i18n=wk_cam]")||tile.parentNode.querySelector("[data-i18n=wk_cam_off]");
-    img.src="images/pineview-cam-offline.jpg"; img.alt="Archived daylight photo from the Pineview crossing construction camera. The camera is temporarily offline.";
-    tile.setAttribute("aria-label","The Pineview construction camera is temporarily offline. Opens the camera page.");
+    img.src="images/pineview-cam-offline.jpg"; img.alt="Archived daylight photo from the Pineview crossing construction camera. The camera has been discontinued.";
+    tile.setAttribute("aria-label","The Pineview construction camera has been discontinued. Opens the camera page with an archived photo.");
     chip.setAttribute("data-i18n","wk_cam_off_chip"); chip.textContent=TXT[lang].chip; chip.style.background="#5b6770";
     badge.setAttribute("data-i18n","wk_cam_badge_off"); badge.textContent=TXT[lang].badge;
     if(label){ label.setAttribute("data-i18n","wk_cam_off"); label.textContent=TXT[lang].label; }
@@ -2193,7 +2193,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     <!-- Action buttons row -->
     <div style="display:flex;justify-content:center;align-items:center;gap:8px;margin-bottom:24px;flex-wrap:wrap;">
       <a href="files/Pineview_Construction_Camera.html" target="_blank" rel="noopener" class="cam-feed-pill" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;padding:8px 16px;border-radius:20px;font-family:'Barlow Condensed',sans-serif;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;">
-        📷 <span data-i18n="cam_btn">Construction Camera</span> <span style="font-size:0.65rem;background:white;color:var(--canyon-rust);padding:2px 8px;border-radius:10px;margin-left:2px;vertical-align:middle;">NEW</span>
+        📷 <span data-i18n="cam_btn">Construction Camera</span> <span style="font-size:0.65rem;background:white;color:var(--canyon-rust);padding:2px 8px;border-radius:10px;margin-left:2px;vertical-align:middle;">ENDED</span>
       </a>
       <span style="display:inline-flex;align-items:center;gap:6px;background:rgba(26,69,96,0.05);color:var(--water-dark);padding:8px 16px;border-radius:20px;border:1px solid rgba(26,69,96,0.25);font-family:'Barlow Condensed',sans-serif;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;">
         <span data-i18n="pano_label">🔭 360° Panorama:</span>
@@ -4028,9 +4028,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     wk_traffic_badge: { en: 'Traffic cams', es: 'C\u00e1maras de tr\u00e1fico' },
     wk_cam: { en: 'Live construction cam', es: 'C\u00e1mara de construcci\u00f3n en vivo' },
     wk_cam_badge: { en: 'Updates every 5 min', es: 'Cada 5 min' },
-    wk_cam_badge_off: { en: 'Camera offline', es: 'C\u00e1mara fuera de servicio' },
-    wk_cam_off_chip: { en: 'Offline', es: 'Sin conexi\u00f3n' },
-    wk_cam_off: { en: 'Construction cam (temporarily offline)', es: 'C\u00e1mara de construcci\u00f3n (temporalmente fuera de servicio)' },
+    wk_cam_badge_off: { en: 'Camera discontinued', es: 'C\u00e1mara descontinuada' },
+    wk_cam_off_chip: { en: 'Ended', es: 'Finalizada' },
+    wk_cam_off: { en: 'Construction cam (discontinued)', es: 'C\u00e1mara de construcci\u00f3n (descontinuada)' },
     wk_v2: { en: 'Drone comparison: Oct 6 vs Nov 17', es: 'Comparaci\u00f3n con dron: 6 oct vs 17 nov' },
     wk_photos_all: { en: 'View all project photos & videos \u2192', es: 'Ver todas las fotos y videos del proyecto \u2192' },
     sch_flag_updated: { en: 'Updated', es: 'Actualizado' },
