@@ -1781,10 +1781,23 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
 <script>
 (function(){
   var img=document.getElementById("camTileImg"); if(!img) return;
+  var TXT={en:{chip:"Offline",badge:"Camera offline",label:"Construction cam (temporarily offline)"},es:{chip:"Sin conexi\u00f3n",badge:"C\u00e1mara fuera de servicio",label:"C\u00e1mara de construcci\u00f3n (temporalmente fuera de servicio)"}};
+  function goOffline(){
+    var lang=(document.getElementById("langES")&&document.getElementById("langES").classList.contains("active"))?"es":"en";
+    var tile=document.getElementById("camTile"); var chip=tile.querySelector(".cam-live"); var badge=tile.querySelector(".vid-badge"); var label=tile.parentNode.querySelector("[data-i18n=wk_cam]")||tile.parentNode.querySelector("[data-i18n=wk_cam_off]");
+    img.src="images/pineview-cam-offline.jpg"; img.alt="Archived daylight photo from the Pineview crossing construction camera. The camera is temporarily offline.";
+    tile.setAttribute("aria-label","The Pineview construction camera is temporarily offline. Opens the camera page.");
+    chip.setAttribute("data-i18n","wk_cam_off_chip"); chip.textContent=TXT[lang].chip; chip.style.background="#5b6770";
+    badge.setAttribute("data-i18n","wk_cam_badge_off"); badge.textContent=TXT[lang].badge;
+    if(label){ label.setAttribute("data-i18n","wk_cam_off"); label.textContent=TXT[lang].label; }
+  }
+  fetch("camera_offline.json?v="+Date.now()).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(o){
+    if(o && o.offline){ goOffline(); return; }
   fetch("pineview_cam.json?v="+Date.now()).then(function(r){return r.json();}).then(function(d){
     if(d && d.hold){ img.style.display="none"; return; }
     if(d && d.photo_date){ img.src="images/pineview-cam-latest.jpg?v="+encodeURIComponent(d.photo_date); }
   }).catch(function(){});
+  });
 })();
 </script>
 
@@ -4017,6 +4030,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     wk_traffic_badge: { en: 'Traffic cams', es: 'C\u00e1maras de tr\u00e1fico' },
     wk_cam: { en: 'Live construction cam', es: 'C\u00e1mara de construcci\u00f3n en vivo' },
     wk_cam_badge: { en: 'Updates every 5 min', es: 'Cada 5 min' },
+    wk_cam_badge_off: { en: 'Camera offline', es: 'C\u00e1mara fuera de servicio' },
+    wk_cam_off_chip: { en: 'Offline', es: 'Sin conexi\u00f3n' },
+    wk_cam_off: { en: 'Construction cam (temporarily offline)', es: 'C\u00e1mara de construcci\u00f3n (temporalmente fuera de servicio)' },
     wk_v2: { en: 'Drone comparison: Oct 6 vs Nov 17', es: 'Comparaci\u00f3n con dron: 6 oct vs 17 nov' },
     wk_photos_all: { en: 'View all project photos & videos \u2192', es: 'Ver todas las fotos y videos del proyecto \u2192' },
     sch_flag_updated: { en: 'Updated', es: 'Actualizado' },

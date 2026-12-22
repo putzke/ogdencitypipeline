@@ -211,6 +211,23 @@
     color: white; background: rgba(0,0,0,0.55);
     border: 1px solid rgba(255,255,255,0.5); border-radius: 6px; padding: 7px 14px; cursor: pointer;
   }
+  .offline-banner {
+    padding: 14px 20px;
+    background: #FFF4E5;
+    border-bottom: 3px solid var(--canyon-rust);
+    color: #4a2a17;
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+  .offline-banner .ob-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--canyon-rust);
+    margin-bottom: 2px;
+  }
   #camPlaceholder {
     padding: 60px 24px;
     text-align: center;
@@ -286,8 +303,12 @@
         <button type="button" id="camBtnTimelapse" class="toggle-btn" onclick="pineviewCamShow('timelapse')">10-Hr Timelapse</button>
       </div>
     </div>
+    <div class="offline-banner" id="camOffline" role="status" style="display:none;">
+      <div class="ob-title">📷 Camera temporarily offline</div>
+      The construction camera stopped capturing photos on <span id="offSince">Dec 21 at 5:47 AM</span> and is waiting to be serviced on site, so there is no current view and the timelapse is paused. The photo below is the most recent daylight image on file (<span id="offPhoto">Dec 2, 11:12 AM</span>) and is <strong>not</strong> a current view. Photos and the timelapse will return once the camera is back in service.
+    </div>
     <div class="viewer">
-      <img id="camImgLatest" alt="Latest photo from the Pineview crossing construction camera — click for full screen" title="Click for full screen" src="../images/pineview-cam-latest.jpg"
+      <img id="camImgLatest" alt="Latest photo from the Pineview crossing construction camera — click for full screen" title="Click for full screen"
            onload="document.getElementById('camPlaceholder').style.display='none';"
            onerror="this.style.display='none';document.getElementById('camPlaceholder').style.display='block';">
       <video id="camVideo" style="display:none;" controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture disableRemotePlayback oncontextmenu="return false;" loop muted playsinline preload="none"
@@ -327,7 +348,7 @@
     </div>
     <div class="status-row">
       <span id="camUpdated">Loading feed status…</span>
-      <span style="opacity:0.6;">Camera captures every 5 minutes · SPYPOINT Flex-S-Dark</span>
+      <span style="opacity:0.6;" id="camCadence">Camera captures every 5 minutes · SPYPOINT Flex-S-Dark</span>
     </div>
     <div class="permission-notice" role="note">
       <div class="pn-title">📢 Media: permission required before using the video</div>
@@ -357,6 +378,9 @@
   var MAIL_BODY = 'Please enter NAME, PHONE and MEDIA NAME before sending email. Video use permission granted only after a response is received from the project team\n\nNAME:\nPHONE:\nMEDIA NAME:\n';
   var VIDEO_URL = '../images/pineview-cam-timelapse.mp4';
   var LATEST_URL = '../images/pineview-cam-latest.jpg';
+  var OFFLINE_URL = '../images/pineview-cam-offline.jpg';
+  var offline = false;          // camera_offline.json says the camera is out of service
+  var offlineCfg = null;
 
   var mode = 'latest';
   var onHold = false;
@@ -381,7 +405,8 @@
   }
 
   function applyMode() {
-    var showingTimelapse = mode === 'timelapse' && !onHold;
+    if (offline) mode = 'latest';
+    var showingTimelapse = mode === 'timelapse' && !onHold && !offline;
     $('camImgLatest').style.display = (showingTimelapse || onHold) ? 'none' : 'block';
     $('camVideo').style.display = showingTimelapse ? 'block' : 'none';
     $('camBtnLatest').classList.toggle('active', !showingTimelapse);
@@ -398,6 +423,8 @@
       ph.innerHTML = '📷 <strong>Camera feed temporarily offline.</strong><br>The project team has paused the camera. Photos and timelapse will return when updates resume.';
       ph.style.display = 'block';
       $('camVideo').pause();
+    } else if (offline) {
+      ph.style.display = 'none';
     } else if (showingTimelapse) {
       ph.style.display = 'none';
     } else {
@@ -525,8 +552,46 @@
   };
 
   // ---- Status / refresh -----------------------------------------------------
+  function applyOffline() {
+    var cfg = offlineCfg || {};
+    $('camOffline').style.display = offline ? 'block' : 'none';
+    if (offline) {
+      if (cfg.since_label) $('offSince').textContent = cfg.since_label;
+      if (cfg.photo_label) $('offPhoto').textContent = cfg.photo_label;
+      $('camBtnTimelapse').disabled = true;
+      $('camBtnTimelapse').textContent = 'Timelapse paused';
+      $('camUpdated').textContent = 'Camera offline since ' + (cfg.since_label || 'Dec 21') + ' · showing archived photo (' + (cfg.photo_label || 'Dec 2') + ')';
+      $('camCadence').textContent = 'Camera not capturing · SPYPOINT Flex-S-Dark';
+      $('camStatStrip').style.display = 'none';
+      $('camToolHint').textContent = 'Archived photo — not a current view. Tip: click the photo to view it full screen.';
+      $('camVideo').pause();
+      var src = OFFLINE_URL;
+      if ($('camImgLatest').getAttribute('src') !== src) $('camImgLatest').src = src;
+      if ($('camFs').classList.contains('open')) $('camFsImg').src = src;
+      applyMode();
+    } else {
+      $('camBtnTimelapse').textContent = '10-Hr Timelapse';
+      $('camCadence').textContent = 'Camera captures every 5 minutes · SPYPOINT Flex-S-Dark';
+    }
+  }
+
   function refreshStatus() {
-    fetch('../pineview_cam.json?v=' + Date.now())
+    fetch('../camera_offline.json?v=' + Date.now())
+      .then(function(r) { return r.ok ? r.json() : {}; })
+      .catch(function() { return {}; })
+      .then(function(o) {
+        var was = offline;
+        offline = !!(o && o.offline);
+        offlineCfg = o;
+        if (was && !offline) { $('camImgLatest').removeAttribute('src'); }
+        if (offline) { applyOffline(); return; }
+        applyOffline();
+        return refreshLive();
+      });
+  }
+
+  function refreshLive() {
+    return fetch('../pineview_cam.json?v=' + Date.now())
       .then(function(r) { if (!r.ok) throw new Error('no data'); return r.json(); })
       .then(function(d) {
         lastMeta = d;
