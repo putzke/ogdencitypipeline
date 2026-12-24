@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:14:39Z",
+  "updated": "2026-12-24T18:42:03Z",
   "location": "Huntsville, UT 84317",
   "latitude": 41.26077,
   "longitude": -111.76994,
@@ -13,10 +13,10 @@
   "forecast": [
     {
       "date": "2026-12-24",
-      "hi_f": 27,
-      "lo_f": 8,
+      "hi_f": 26,
+      "lo_f": 4,
       "precip_in": 0.0,
-      "precip_prob_pct": 2,
+      "precip_prob_pct": 1,
       "weathercode": 3,
       "label": "Overcast",
       "icon": "\u2601\ufe0f"
@@ -24,37 +24,37 @@
     {
       "date": "2026-12-25",
       "hi_f": 34,
-      "lo_f": 22,
-      "precip_in": 0.28,
-      "precip_prob_pct": 75,
-      "weathercode": 75,
-      "label": "Heavy snow",
+      "lo_f": 20,
+      "precip_in": 0.11,
+      "precip_prob_pct": 54,
+      "weathercode": 73,
+      "label": "Snow",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-26",
       "hi_f": 34,
       "lo_f": 16,
-      "precip_in": 0.1,
-      "precip_prob_pct": 22,
-      "weathercode": 85,
-      "label": "Snow showers",
+      "precip_in": 0.04,
+      "precip_prob_pct": 24,
+      "weathercode": 73,
+      "label": "Snow",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-27",
-      "hi_f": 32,
+      "hi_f": 31,
       "lo_f": 13,
-      "precip_in": 0.11,
+      "precip_in": 0.27,
       "precip_prob_pct": 75,
-      "weathercode": 85,
+      "weathercode": 86,
       "label": "Snow showers",
       "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-28",
-      "hi_f": 36,
-      "lo_f": 13,
+      "hi_f": 34,
+      "lo_f": 11,
       "precip_in": 0.0,
       "precip_prob_pct": 1,
       "weathercode": 3,
@@ -63,7 +63,7 @@
     },
     {
       "date": "2026-12-29",
-      "hi_f": 36,
+      "hi_f": 35,
       "lo_f": 22,
       "precip_in": 0.0,
       "precip_prob_pct": 4,
@@ -73,12 +73,12 @@
     },
     {
       "date": "2026-12-30",
-      "hi_f": 36,
-      "lo_f": 22,
-      "precip_in": 0.04,
-      "precip_prob_pct": 32,
-      "weathercode": 51,
-      "label": "Light drizzle",
+      "hi_f": 37,
+      "lo_f": 23,
+      "precip_in": 0.14,
+      "precip_prob_pct": 45,
+      "weathercode": 55,
+      "label": "Heavy drizzle",
       "icon": "\ud83c\udf26\ufe0f"
     }
   ]
