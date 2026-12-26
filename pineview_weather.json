@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:50:59Z",
+  "updated": "2026-12-26T17:38:56Z",
   "location": "Huntsville, UT 84317",
   "latitude": 41.26077,
   "longitude": -111.76994,
@@ -13,28 +13,28 @@
   "forecast": [
     {
       "date": "2026-12-26",
-      "hi_f": 34,
-      "lo_f": 17,
+      "hi_f": 33,
+      "lo_f": 19,
       "precip_in": 0.0,
-      "precip_prob_pct": 1,
+      "precip_prob_pct": 2,
       "weathercode": 3,
       "label": "Overcast",
       "icon": "\u2601\ufe0f"
     },
     {
       "date": "2026-12-27",
-      "hi_f": 36,
-      "lo_f": 16,
-      "precip_in": 0.0,
-      "precip_prob_pct": 38,
-      "weathercode": 3,
-      "label": "Overcast",
-      "icon": "\u2601\ufe0f"
+      "hi_f": 34,
+      "lo_f": 22,
+      "precip_in": 0.03,
+      "precip_prob_pct": 39,
+      "weathercode": 73,
+      "label": "Snow",
+      "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-28",
       "hi_f": 38,
-      "lo_f": 17,
+      "lo_f": 18,
       "precip_in": 0.0,
       "precip_prob_pct": 0,
       "weathercode": 3,
@@ -43,42 +43,42 @@
     },
     {
       "date": "2026-12-29",
-      "hi_f": 35,
-      "lo_f": 23,
-      "precip_in": 0.05,
-      "precip_prob_pct": 9,
-      "weathercode": 73,
-      "label": "Snow",
-      "icon": "\ud83c\udf28\ufe0f"
+      "hi_f": 36,
+      "lo_f": 22,
+      "precip_in": 0.0,
+      "precip_prob_pct": 7,
+      "weathercode": 3,
+      "label": "Overcast",
+      "icon": "\u2601\ufe0f"
     },
     {
       "date": "2026-12-30",
       "hi_f": 37,
       "lo_f": 23,
-      "precip_in": 0.04,
-      "precip_prob_pct": 43,
-      "weathercode": 51,
-      "label": "Light drizzle",
-      "icon": "\ud83c\udf26\ufe0f"
+      "precip_in": 0.24,
+      "precip_prob_pct": 42,
+      "weathercode": 75,
+      "label": "Heavy snow",
+      "icon": "\ud83c\udf28\ufe0f"
     },
     {
       "date": "2026-12-31",
-      "hi_f": 38,
-      "lo_f": 32,
-      "precip_in": 0.91,
-      "precip_prob_pct": 63,
-      "weathercode": 81,
-      "label": "Rain showers",
+      "hi_f": 39,
+      "lo_f": 31,
+      "precip_in": 0.13,
+      "precip_prob_pct": 66,
+      "weathercode": 55,
+      "label": "Heavy drizzle",
       "icon": "\ud83c\udf26\ufe0f"
     },
     {
       "date": "2027-01-01",
-      "hi_f": 36,
-      "lo_f": 28,
-      "precip_in": 0.74,
-      "precip_prob_pct": 62,
-      "weathercode": 61,
-      "label": "Light rain",
+      "hi_f": 37,
+      "lo_f": 32,
+      "precip_in": 0.51,
+      "precip_prob_pct": 48,
+      "weathercode": 63,
+      "label": "Rain",
       "icon": "\ud83c\udf27\ufe0f"
     }
   ]
