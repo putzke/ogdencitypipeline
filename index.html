@@ -1837,11 +1837,11 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
   <div class="phase-bar-inner">
     <span class="phase-label" data-i18n="phase_status">Project Status:</span>
     <div class="phase-badges">
-      <span class="badge badge-complete"><span class="badge-dot" aria-hidden="true"></span data-i18n="phase_1">Phase 1 — Complete</span>
-      <span class="badge badge-complete"><span class="badge-dot" aria-hidden="true"></span data-i18n="phase_2">Phase 2 — Complete</span>
-      <span class="badge badge-active"><span class="badge-dot" aria-hidden="true"></span data-i18n="phase_eb">East Bench — Active (May 2026 – Spring 2027)</span>
-      <span class="badge badge-active"><span class="badge-dot" aria-hidden="true"></span data-i18n="phase_pw">Pineview Reservoir Crossing — Active</span>
-      <span class="badge badge-active"><span class="badge-dot" aria-hidden="true"></span data-i18n="phase_p4">Phase 4 — Canyon: SR-39 Lane Closure Underway</span>
+      <span class="badge badge-complete"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="phase_1">Phase 1 — Complete</span></span>
+      <span class="badge badge-complete"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="phase_2">Phase 2 — Complete</span></span>
+      <span class="badge badge-active"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="phase_eb">East Bench — Active (May 2026 – Spring 2027)</span></span>
+      <span class="badge badge-active"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="phase_pw">Pineview Reservoir Crossing — Lakebed Complete; Onshore Work Through Feb. 1</span></span>
+      <span class="badge badge-active"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="phase_p4">Phase 4 — Canyon: SR-39 Lane Closure Underway</span></span>
     </div>
   </div>
 </div>
@@ -2033,10 +2033,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
   <div class="section-inner">
     <p class="section-label" data-i18n="label_schedule">Construction Timeline</p>
     <h2 class="section-title" id="schedule-title" data-i18n="title_schedule">Current Schedule</h2>
-    <p class="schedule-updated" data-i18n="sch_updated">Updated November 17, 2026 · Schedule subject to change due to weather and materials availability</p>
+    <p class="schedule-updated" data-i18n="sch_updated">Updated December 28, 2026 · Schedule subject to change due to weather and materials availability</p>
 
     <div class="schedule-hours" style="margin-top:6px;margin-bottom:26px;">
-      <p><strong data-i18n-html="sch_hours">Work Hours:</strong> Sunrise to Dusk, Monday–Friday. Work will occur on Saturdays and at night (at the Pineview Reservoir crossing) as necessary to stay ahead of schedule.</p>
+      <p data-i18n-html="sch_hours"><strong>Work Hours:</strong> Sunrise to Dusk, Monday–Friday. Work will occur on Saturdays as necessary to stay ahead of schedule. Starting Monday, Jan. 4, crews working along SR-39 will resume work 7 days a week to complete that work on schedule by April 2027.</p>
     </div>
 
     <!-- Legend -->
@@ -2111,10 +2111,18 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
         <span class="sch-status sch-complete" data-i18n="sch_s_complete">Complete</span>
       </div>
       <div class="schedule-item">
-        <div><span class="sch-chip sch-chip-active">Sep 14 – Feb 2027</span></div>
+        <div><span class="sch-chip sch-chip-complete">Sep 14 – Dec 2026</span></div>
         <div>
-          <p class="sch-title"><a href="#pineview" style="color:inherit;text-decoration:none;border-bottom:1.5px solid var(--canyon-stone);" data-i18n="sch_t7">Pineview Reservoir Crossing — Pipeline Installation</a></p>
-          <p class="sch-desc">Crews will undergo construction of the Pineview Reservoir crossing phase from Port Ramp Marina to Browning Point. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">View details ↓</a></p>
+          <p class="sch-title"><a href="#pineview" style="color:inherit;text-decoration:none;border-bottom:1.5px solid var(--canyon-stone);" data-i18n="sch_t7">Pineview Reservoir Crossing — Pipeline Installation Across the Lakebed</a></p>
+          <p class="sch-desc" data-i18n-html="sch_d7a">Pipeline installation across Pineview Reservoir, from Port Ramp Marina to Browning Point, is complete. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">View details ↓</a></p>
+        </div>
+        <span class="sch-status sch-complete" data-i18n="sch_s_complete">Complete</span>
+      </div>
+      <div class="schedule-item">
+        <div><span class="sch-chip sch-chip-active">Dec 2026 – Feb 1, 2027</span></div>
+        <div>
+          <p class="sch-title"><a href="#pineview" style="color:inherit;text-decoration:none;border-bottom:1.5px solid var(--canyon-stone);" data-i18n="sch_t7b">Pineview Reservoir Crossing — Onshore Work</a></p>
+          <p class="sch-desc" data-i18n-html="sch_d7b">Crews are continuing onshore work at Pineview — staging area cleanup, the Port Ramp rebuild, and Wellfield and Marina rehab/clean-up — through February 1, 2027. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">View details ↓</a></p>
         </div>
         <span class="sch-status sch-active" data-i18n="sch_s_active">Active Now</span>
       </div>
@@ -2199,6 +2207,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
   <div class="section-inner">
     <p class="section-label" data-i18n="label_press">Active Construction</p>
     <h2 class="section-title" id="pineview-title" data-i18n="title_press">Pineview Reservoir Pipeline Crossing</h2>
+    <p id="pvStatus" style="max-width:780px;margin:-4px auto 22px;text-align:center;font-size:0.95rem;line-height:1.65;color:var(--text-mid);" data-i18n-html="pv_status"><strong>Crossing complete across the lakebed.</strong> Pipeline installation across Pineview Reservoir is finished. Crews are continuing onshore work — staging area cleanup, the Port Ramp rebuild, and Wellfield and Marina rehab/clean-up — through February 1, 2027.</p>
 
     <!-- Action buttons row -->
     <div style="display:flex;justify-content:center;align-items:center;gap:8px;margin-bottom:24px;flex-wrap:wrap;">
@@ -2247,7 +2256,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
             <div style="margin-bottom:14px;position:relative;">
               <div style="position:absolute;left:-28px;top:3px;width:11px;height:11px;border-radius:50%;background:var(--accent-green);border:2.5px solid white;"></div>
               <div style="font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:700;color:var(--water-dark);" data-i18n="sched_t1">Reservoir drawdown to construction pool</div>
-              <div style="font-size:0.76rem;color:var(--text-mid);margin-top:2px;line-height:1.5;" data-i18n="sched_d1">Target elevation: 4,835 ft · In progress</div>
+              <div style="font-size:0.76rem;color:var(--text-mid);margin-top:2px;line-height:1.5;" data-i18n="sched_d1">Target elevation: 4,835 ft · Reached</div>
               <div class="sched-progress" id="sched-drawdown" style="display:none;margin-top:6px;align-items:center;gap:8px;">
                 <div style="flex:1;height:5px;background:rgba(196,168,130,0.25);border-radius:3px;overflow:hidden;"><div class="sched-progress-fill" style="width:0%;height:100%;background:var(--accent-green);border-radius:3px;"></div></div>
                 <span class="sched-progress-pct" style="font-size:0.7rem;color:var(--text-mid);font-weight:600;white-space:nowrap;"></span>
@@ -2284,21 +2293,21 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
                 <span class="sched-progress-ahead" style="display:none;font-size:0.68rem;font-weight:700;color:var(--accent-green);white-space:nowrap;">✓ Ahead of Schedule</span>
               </div>
             </div>
-            <div id="sched-slipline-card" style="margin:8px 0 20px -14px;padding:12px 12px 8px;position:relative;border:2px solid var(--accent-green);border-radius:10px;background:rgba(61,122,80,0.07);">
-              <span style="position:absolute;top:-11px;right:12px;background:var(--accent-green);color:#fff;font-family:'Inter',sans-serif;font-size:0.64rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;padding:2px 9px;border-radius:10px;white-space:nowrap;" data-i18n="sched_flag">🚩 Running ahead of schedule</span>
-              <div style="position:absolute;left:-16px;top:15px;width:11px;height:11px;border-radius:50%;background:var(--accent-green);border:2.5px solid white;"></div>
-              <div style="font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:700;color:var(--water-dark);" data-i18n="sched_t5">Main 48 in Pipeline Installation Cont'd; Old-36 in slipped pipeline to become temporarily active by 12/2, remove road base material, misc. vault connections, Port Ramp rebuild, and lake bed restoration to original elevation</div>
-              <div style="font-size:0.76rem;color:var(--text-mid);margin-top:2px;line-height:1.5;" data-i18n="sched_d5">Road removal expected by December 12 · Now expected through December 18 (originally January 1) · Day and night work</div>
+            <div id="sched-slipline-card" style="margin-bottom:14px;position:relative;">
+              <div style="position:absolute;left:-28px;top:3px;width:11px;height:11px;border-radius:50%;background:var(--accent-green);border:2.5px solid white;"></div>
+              <div style="font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:700;color:var(--water-dark);" data-i18n="sched_t5">Main 48 in Pipeline Installation Cont'd; Old-36 in slipped pipeline to become temporarily active by 12/2, remove road base material, misc. vault connections, and lake bed restoration to original elevation</div>
+              <div style="font-size:0.76rem;color:var(--text-mid);margin-top:2px;line-height:1.5;" data-i18n="sched_d5">Completed ahead of schedule (originally targeted January 1) · Day and night work</div>
               <div class="sched-progress" id="sched-slipline" style="display:none;margin-top:6px;align-items:center;gap:8px;">
                 <div style="flex:1;height:5px;background:rgba(196,168,130,0.25);border-radius:3px;overflow:hidden;"><div class="sched-progress-fill" style="width:0%;height:100%;background:var(--accent-green);border-radius:3px;"></div></div>
                 <span class="sched-progress-pct" style="font-size:0.7rem;color:var(--text-mid);font-weight:600;white-space:nowrap;"></span>
                 <span class="sched-progress-ahead" style="display:none;font-size:0.68rem;font-weight:700;color:var(--accent-green);white-space:nowrap;">✓ Ahead of Schedule</span>
               </div>
             </div>
-            <div style="position:relative;">
-              <div style="position:absolute;left:-28px;top:3px;width:11px;height:11px;border-radius:50%;background:rgba(196,168,130,0.2);border:2.5px solid white;"></div>
-              <div style="font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:700;color:var(--water-dark);" data-i18n="sched_t6">Mostly onshore work | Wellfield, Port Ramp rebuild &amp; Marina rehab/clean-up</div>
-              <div style="font-size:0.76rem;color:var(--text-mid);margin-top:2px;line-height:1.5;" data-i18n="sched_d6">Through February 1, 2027</div>
+            <div id="sched-restoration-card" style="margin:8px 0 6px -14px;padding:12px 12px 8px;position:relative;border:2px solid var(--accent-green);border-radius:10px;background:rgba(61,122,80,0.07);">
+              <span style="position:absolute;top:-11px;right:12px;background:var(--accent-green);color:#fff;font-family:'Inter',sans-serif;font-size:0.64rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;padding:2px 9px;border-radius:10px;white-space:nowrap;" data-i18n="sched_flag2">🚧 Current phase</span>
+              <div style="position:absolute;left:-16px;top:15px;width:11px;height:11px;border-radius:50%;background:var(--accent-green);border:2.5px solid white;"></div>
+              <div style="font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:700;color:var(--water-dark);" data-i18n="sched_t6">Onshore work | Staging area cleanup, Wellfield, Port Ramp rebuild &amp; Marina rehab/clean-up</div>
+              <div style="font-size:0.76rem;color:var(--text-mid);margin-top:2px;line-height:1.5;" data-i18n="sched_d6">Crossing complete across the lakebed · Onshore work through February 1, 2027</div>
               <div class="sched-progress" id="sched-restoration" style="display:none;margin-top:6px;align-items:center;gap:8px;">
                 <div style="flex:1;height:5px;background:rgba(196,168,130,0.25);border-radius:3px;overflow:hidden;"><div class="sched-progress-fill" style="width:0%;height:100%;background:var(--accent-green);border-radius:3px;"></div></div>
                 <span class="sched-progress-pct" style="font-size:0.7rem;color:var(--text-mid);font-weight:600;white-space:nowrap;"></span>
@@ -3407,7 +3416,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
 
     <div class="ph4-note">
       <span aria-hidden="true" style="font-size:1.3rem;line-height:1.2;">❄️</span>
-      <span data-i18n-html="ph4_conc">Crews are also working at the <a href="#pineview">Pineview Reservoir Pipeline Crossing</a> this winter, so plan for possible delays throughout the canyon and check back here for updates. See <a href="traffic.html">live cameras, travel times, and the UDOT road sign</a>.</span>
+      <span data-i18n-html="ph4_conc">Crews are also finishing onshore work at the <a href="#pineview">Pineview Reservoir Pipeline Crossing</a> through February 1, 2027, so plan for possible delays throughout the canyon and check back here for updates. See <a href="traffic.html">live cameras, travel times, and the UDOT road sign</a>.</span>
     </div>
   </div>
 </section>
@@ -3861,7 +3870,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     ph4_f4t: { en: 'Questions', es: 'Preguntas' },
     ph4_map_cap: { en: 'Lane closure area (orange dashed line): one-way alternating traffic day and night.', es: 'Área del cierre de carril (línea naranja discontinua): tráfico alterno en un solo sentido, de día y de noche.' },
     ph4_pdf: { en: 'Download the lane closure flyer (PDF) →', es: 'Descargar el volante del cierre de carril (PDF) →' },
-    ph4_conc: { en: 'Crews are also working at the <a href="#pineview">Pineview Reservoir Pipeline Crossing</a> this winter, so plan for possible delays throughout the canyon and check back here for updates. See <a href="traffic.html">live cameras, travel times, and the UDOT road sign</a>.', es: 'Las cuadrillas también trabajan este invierno en el <a href="#pineview">Cruce de Tubería de la Presa Pineview</a>, así que planifique posibles demoras en todo el cañón y vuelva a consultar aquí para ver las actualizaciones. Vea las <a href="traffic.html">cámaras en vivo, los tiempos de viaje y el letrero vial de UDOT</a>.' },
+    ph4_conc: { en: 'Crews are also finishing onshore work at the <a href="#pineview">Pineview Reservoir Pipeline Crossing</a> through February 1, 2027, so plan for possible delays throughout the canyon and check back here for updates. See <a href="traffic.html">live cameras, travel times, and the UDOT road sign</a>.', es: 'Las cuadrillas también están terminando el trabajo en tierra en el <a href="#pineview">Cruce de Tubería de la Presa Pineview</a> hasta el 1 de febrero de 2027, así que planifique posibles demoras en todo el cañón y vuelva a consultar aquí para ver las actualizaciones. Vea las <a href="traffic.html">cámaras en vivo, los tiempos de viaje y el letrero vial de UDOT</a>.' },
     nav_photos:   { en: 'Photos',        es: 'Fotos' },
     nav_contact:  { en: 'Contact',       es: 'Contacto' },
 
@@ -3935,7 +3944,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     phase_1:     { en: 'Phase 1 — Complete',                           es: 'Fase 1 — Completada' },
     phase_2:     { en: 'Phase 2 — Complete',                           es: 'Fase 2 — Completada' },
     phase_eb:    { en: 'East Bench — Active (May 2026 – Spring 2027)',           es: 'East Bench — Activa (mayo 2026 – primavera 2027)' },
-    phase_pw:    { en: 'Pineview Reservoir Crossing — Active',      es: 'Cruce de la Presa Pineview — Activo' },
+    phase_pw: { en: 'Pineview Reservoir Crossing — Lakebed Complete; Onshore Work Through Feb. 1', es: 'Cruce de la Presa Pineview — Lecho completado; trabajo en tierra hasta el 1 de feb.' },
+    pv_status: { en: '<strong>Crossing complete across the lakebed.</strong> Pipeline installation across Pineview Reservoir is finished. Crews are continuing onshore work — staging area cleanup, the Port Ramp rebuild, and Wellfield and Marina rehab/clean-up — through February 1, 2027.', es: '<strong>Cruce completado a través del lecho del embalse.</strong> La instalación de la tubería a través del embalse Pineview ha terminado. Las cuadrillas continúan con el trabajo en tierra —limpieza de las áreas de almacenamiento, reconstrucción de Port Ramp y rehabilitación y limpieza del campo de pozos y de la marina— hasta el 1 de febrero de 2027.' },
 
     // Notice bar
     notice_udwr:   { en: 'UDWR — Anglers Notice',          es: 'UDWR — Aviso para Pescadores' },
@@ -3997,7 +4007,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     contact_heading: { en: 'Have a question or concern?', es: '¿Tiene una pregunta o inquietud?' },
 
     // Schedule section
-    sch_updated: { en: 'Updated November 17, 2026 · Schedule subject to change due to weather and materials availability', es: 'Actualizado 17 de noviembre de 2026 · El calendario está sujeto a cambios por clima y disponibilidad de materiales' },
+    sch_updated: { en: 'Updated December 28, 2026 · Schedule subject to change due to weather and materials availability', es: 'Actualizado 28 de diciembre de 2026 · El calendario está sujeto a cambios por clima y disponibilidad de materiales' },
     sch_complete: { en: '● Complete', es: '● Completado' },
     sch_active_now: { en: '● Active Now', es: '● Activo Ahora' },
     sch_upcoming_legend: { en: '● Upcoming', es: '● Próximo' },
@@ -4011,7 +4021,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     sch_t4: { en: 'Geotechnical & Survey Work', es: 'Trabajo Geotécnico y de Topografía' },
     sch_t5: { en: 'Pipeline Staging — Gray Cliff Lodge Area', es: 'Área de Preparación — Zona de Gray Cliff Lodge' },
     sch_t6: { en: 'Pineview Reservoir Crossing — Geotechnical Work', es: 'Cruce de la Presa Pineview — Trabajo Geotécnico' },
-    sch_t7: { en: 'Pineview Reservoir Crossing — Pipeline Installation', es: 'Cruce de la Presa Pineview — Instalación de Tubería' },
+    sch_t7: { en: 'Pineview Reservoir Crossing — Pipeline Installation Across the Lakebed', es: 'Cruce de la Presa Pineview — Instalación de Tubería a Través del Lecho del Embalse' },
+    sch_t7b: { en: 'Pineview Reservoir Crossing — Onshore Work', es: 'Cruce de la Presa Pineview — Trabajo en Tierra' },
+    sch_d7a: { en: 'Pipeline installation across Pineview Reservoir, from Port Ramp Marina to Browning Point, is complete. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">View details ↓</a>', es: 'La instalación de la tubería a través del embalse Pineview, desde la marina de Port Ramp hasta Browning Point, está completa. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">Ver detalles ↓</a>' },
+    sch_d7b: { en: 'Crews are continuing onshore work at Pineview — staging area cleanup, the Port Ramp rebuild, and Wellfield and Marina rehab/clean-up — through February 1, 2027. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">View details ↓</a>', es: 'Las cuadrillas continúan con el trabajo en tierra en Pineview —limpieza de las áreas de almacenamiento, reconstrucción de Port Ramp y rehabilitación y limpieza del campo de pozos y de la marina— hasta el 1 de febrero de 2027. <a href="#pineview" style="color:var(--canyon-stone);font-weight:600;font-size:0.82rem;">Ver detalles ↓</a>' },
     sch_t8: { en: 'Upper Canyon Pipeline Replacement', es: 'Reemplazo de Tubería en el Cañón Superior' },
     sch_t9: { en: 'Lower Hermitage Pipeline Replacement', es: 'Reemplazo de Tubería en Lower Hermitage' },
     sch_t10: { en: 'Estimated Project Completion', es: 'Finalización Estimada del Proyecto' },
@@ -4049,7 +4062,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     sch_s_upcoming: { en: 'Upcoming', es: 'Próximo' },
     sch_tentative: { en: '* Tentative', es: '* Tentativo' },
     sch_target: { en: 'Target', es: 'Meta' },
-    sch_hours: { en: '<strong>Work Hours:</strong> Sunrise to Dusk, Monday–Friday. Work will occur on Saturdays and at night (at the Pineview Reservoir crossing) as necessary to stay ahead of schedule.', es: '<strong>Horario de Trabajo:</strong> De amanecer a atardecer, de lunes a viernes. Se trabajará los sábados y por la noche (en el cruce del embalse Pineview) según sea necesario para mantenerse adelantado al cronograma.' },
+    sch_hours: { en: '<strong>Work Hours:</strong> Sunrise to Dusk, Monday–Friday. Work will occur on Saturdays as necessary to stay ahead of schedule. Starting Monday, Jan. 4, crews working along SR-39 will resume work 7 days a week to complete that work on schedule by April 2027.', es: '<strong>Horario de Trabajo:</strong> De amanecer a atardecer, de lunes a viernes. Se trabajará los sábados según sea necesario para mantenerse adelantado al cronograma. A partir del lunes 4 de enero, las cuadrillas que trabajan a lo largo de la SR-39 reanudarán el trabajo los 7 días de la semana para terminar esa obra a tiempo, en abril de 2027.' },
 
     // FAQ
     fq1: { en: 'Can I expect water service interruptions?', es: '¿Puedo esperar interrupciones en el servicio de agua?' },
@@ -4129,18 +4142,19 @@ button:focus-visible, a:focus-visible { outline: 3px solid #2A6D8F; outline-offs
     // Reservoir Crossing Schedule
     sched_header: { en: 'Reservoir Crossing Schedule', es: 'Calendario de Cruce del Embalse' },
     sched_t1: { en: 'Reservoir drawdown to construction pool', es: 'Descenso del embalse a la piscina de construcción' },
-    sched_d1: { en: 'Target elevation: 4,835 ft · In progress', es: 'Elevación objetivo: 4,835 pies · En curso' },
+    sched_d1: { en: 'Target elevation: 4,835 ft · Reached', es: 'Elevación objetivo: 4,835 pies · Alcanzada' },
     sched_t2: { en: 'Pipeline crossing activity begins', es: 'Inicia la actividad de cruce de la tubería' },
     sched_d2: { en: 'Underway since Sept 14 · Increased truck traffic hauling material to staging areas · Temporary road constructed over reservoir bed', es: 'En curso desde el 14 de septiembre · Aumento del tráfico de camiones transportando materiales a las áreas de acopio · Construcción de un camino temporal sobre el lecho del embalse' },
     sched_t3: { en: 'Temporary road build, drainage, and field material prep', es: 'Construcción de camino temporal, drenaje y preparación de materiales de campo' },
     sched_d3: { en: 'Through mid-October', es: 'Hasta mediados de octubre' },
     sched_t4: { en: 'Slip-lining pipeline to existing system; Wellfield pipeline connections; Main 48 inch Pipeline Installation', es: 'Revestimiento interior (slip-lining) de la tubería al sistema existente; Conexiones de tubería del campo de pozos; Instalación de la tubería principal de 48 pulgadas' },
     sched_d4: { en: 'Through late November · Day work; occasional night work', es: 'Hasta fines de noviembre · Trabajo diurno; trabajo nocturno ocasional' },
-    sched_t5: { en: "Main 48 in Pipeline Installation Cont'd; Old-36 in slipped pipeline to become temporarily active by 12/2, remove road base material, misc. vault connections, Port Ramp rebuild, and lake bed restoration to original elevation", es: "Continuación de la instalación de la tubería principal de 48 pulgadas; la tubería antigua de 36 pulgadas con revestimiento interior (slip-lining) pasará a estar temporalmente activa para el 2 de diciembre; retiro del material de base de la carretera, conexiones varias de bóvedas, reconstrucción de Port Ramp y restauración del lecho del lago a su elevación original" },
-    sched_d5: { en: 'Road removal expected by December 12 · Now expected through December 18 (originally January 1) · Day and night work', es: 'Retiro del camino previsto para el 12 de diciembre \u00b7 Ahora se prev\u00e9 hasta el 18 de diciembre (originalmente el 1 de enero) \u00b7 Trabajo diurno y nocturno' },
+    sched_t5: { en: 'Main 48 in Pipeline Installation Cont\'d; Old-36 in slipped pipeline to become temporarily active by 12/2, remove road base material, misc. vault connections, and lake bed restoration to original elevation', es: 'Continuación de la instalación de la tubería principal de 48 pulgadas; la tubería antigua de 36 pulgadas con revestimiento interior (slip-lining) pasará a estar temporalmente activa para el 2 de diciembre; retiro del material de base de la carretera, conexiones varias de bóvedas y restauración del lecho del lago a su elevación original' },
+    sched_d5: { en: 'Completed ahead of schedule (originally targeted January 1) · Day and night work', es: 'Completado antes de lo programado (originalmente previsto para el 1 de enero) · Trabajo diurno y nocturno' },
     sched_flag: { en: '\ud83d\udea9 Running ahead of schedule', es: '\ud83d\udea9 Adelantado al calendario' },
-    sched_t6: { en: 'Mostly onshore work | Wellfield, Port Ramp rebuild & Marina rehab/clean-up', es: 'Trabajo mayormente en tierra | Campo de pozos, reconstrucción de Port Ramp y rehabilitación y limpieza de la marina' },
-    sched_d6: { en: 'Through February 1, 2027', es: 'Hasta el 1 de febrero de 2027' },
+    sched_flag2: { en: '🚧 Current phase', es: '🚧 Fase actual' },
+    sched_t6: { en: 'Onshore work | Staging area cleanup, Wellfield, Port Ramp rebuild & Marina rehab/clean-up', es: 'Trabajo en tierra | Limpieza de las áreas de almacenamiento, campo de pozos, reconstrucción de Port Ramp y rehabilitación y limpieza de la marina' },
+    sched_d6: { en: 'Crossing complete across the lakebed · Onshore work through February 1, 2027', es: 'Cruce completado a través del lecho del embalse · Trabajo en tierra hasta el 1 de febrero de 2027' },
     weather_header: { en: 'Local Weather — Huntsville, UT', es: 'Clima Local — Huntsville, UT' },
     weather_24h: { en: 'Last 24 hrs (est.)', es: 'Últimas 24 hrs (est.)' },
     weather_7d: { en: 'Past 7 days (est.)', es: 'Últimos 7 días (est.)' },
@@ -4255,8 +4269,8 @@ document.addEventListener('DOMContentLoaded', function() {
     'sched-crossing':     { pct: 0 },                                              // begins Sept 14, 2026 — no defined end date
     'sched-temproad':     { pct: 0, auto: true, start: '2026-09-14', end: '2026-10-14' }, // % auto-computed from today's date within this window
     'sched-installation': { pct: 0, auto: true, start: '2026-10-16', end: '2026-11-30' }, // % auto-computed from today's date (Oct 16 - Nov 30)
-    'sched-slipline':     { pct: 0, auto: true, start: '2026-11-27', end: '2026-12-18' }, // % auto-computed from today's date (Nov 27 - Dec 18; crews running ~2 weeks ahead of the original Jan 1 target)
-    'sched-restoration':  { pct: 0, start: '2027-01-01', end: '2027-02-01' }
+    'sched-slipline':     { pct: 0, auto: true, start: '2026-11-27', end: '2026-12-18' }, // % auto-computed from today's date (Nov 27 - Dec 18; completed ~2 weeks ahead of the original Jan 1 target)
+    'sched-restoration':  { pct: 0, auto: true, start: '2026-12-18', end: '2027-02-01' } // % auto-computed from today's date (Dec 18 - Feb 1; crossing complete, onshore work underway)
   };
   const AHEAD_BUFFER_PCT = 5; // only shows "Ahead of Schedule" once reported % clears the expected-by-date % by this many points
   const SCHED_I18N = {
