@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:15:38Z",
+  "updated": "2026-12-28T16:30:56Z",
   "photo_date": "2026-12-25T13:37:18.433Z",
   "photo_tag": "night",
   "source": "SPYPOINT Flex-S-Dark (unofficial API)",
@@ -26,9 +26,9 @@
       }
     },
     "signal": {
-      "pct": 25,
-      "level": "low"
+      "pct": 100,
+      "level": "high"
     },
-    "status_updated": "2026-12-28T09:13:10.000Z"
+    "status_updated": "2026-12-28T09:28:11.000Z"
   }
 }
