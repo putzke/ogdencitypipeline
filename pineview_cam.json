@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:00:42Z",
+  "updated": "2026-12-31T23:15:34Z",
   "photo_date": "2026-12-25T13:37:18.433Z",
   "photo_tag": "night",
   "source": "SPYPOINT Flex-S-Dark (unofficial API)",
@@ -13,7 +13,7 @@
     "temperature_f": 74,
     "power": {
       "battery": {
-        "pct": 7,
+        "pct": 6,
         "level": "low"
       },
       "solar": {
@@ -25,6 +25,6 @@
       "pct": 90,
       "level": "medium"
     },
-    "status_updated": "2026-12-31T15:58:19.000Z"
+    "status_updated": "2026-12-31T16:13:30.000Z"
   }
 }
